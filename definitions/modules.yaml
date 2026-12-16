@@ -47,6 +47,8 @@ modules:
     displayName: "Auto Nodes"
   - name: "slurm"
     displayName: "Slurm"
+  - name: "token-factory"
+    displayName: "Token Factory"
 
 # DEPRECATED
   - name: "virtual-clusters"

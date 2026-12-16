@@ -138,6 +138,10 @@ modules:
   - private-nodes-auto-nodes
   - standalone
   name: tenancy-models
+- displayName: Token Factory
+  features:
+  - token-factory
+  name: token-factory
 - displayName: UI Customization
   features: []
   name: ui-customization

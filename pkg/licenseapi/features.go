@@ -104,6 +104,8 @@ const (
 
 	Slurm FeatureName = "slurm" // Slurm
 
+	TokenFactory FeatureName = "token-factory" // Token Factory
+
 	VmManagement FeatureName = "vm-management" // VM Management with KubeVirt
 
 	ArgoIntegration FeatureName = "argo-integration" // Argo Integration
@@ -218,6 +220,7 @@ func GetFeatures() []FeatureName {
 		KubeVip,
 		Metal3,
 		Slurm,
+		TokenFactory,
 		VmManagement,
 		ArgoIntegration,
 		VirtualClusterProDistroIntegrationsKubeVirt,
@@ -502,6 +505,11 @@ func GetAllFeatures() []*Feature {
 			DisplayName: "Slurm",
 			Name:        "slurm",
 			Module:      "slurm",
+		},
+		{
+			DisplayName: "Token Factory",
+			Name:        "token-factory",
+			Module:      "token-factory",
 		},
 		{
 			DisplayName: "VM Management with KubeVirt",

@@ -327,6 +327,13 @@ features:
   ui:
     description: "Slurm lets project users create managed Slurm clusters, with the controller, login nodes and node sets provisioned on a cluster the platform manages."
 
+# Token Factory
+- name: "token-factory"
+  displayName: "Token Factory"
+  module: "token-factory"
+  ui:
+    description: "Token Factory lets project users call AI models through an OpenAI-compatible endpoint, on dedicated model deployments or on serverless models that administrators publish."
+
 # VM Management
 - name: "vm-management"
   displayName: "VM Management with KubeVirt"
