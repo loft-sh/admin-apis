@@ -12,12 +12,12 @@ lint *ARGS:
 
 # Generate all Go related APIs and files
 gen:
-  go run k8s.io/code-generator/cmd/deepcopy-gen@v0.28.1 \
+  go run k8s.io/code-generator/cmd/deepcopy-gen@v0.38.0 \
     --go-header-file ./hack/boilerplate.go.txt \
     --input-dirs ./pkg/licenseapi \
     -O zz_generated.deepcopy
   go generate ./...
-  go run k8s.io/kube-openapi/cmd/openapi-gen@v0.0.0-20260127142750-a19766b6e2d4 \
+  go run k8s.io/kube-openapi/cmd/openapi-gen@v0.0.0-20261124193638-7c5f465a2be7 \
     --go-header-file ./hack/boilerplate.go.txt \
     --output-pkg github.com/loft-sh/admin-apis/pkg/licenseapi \
     --output-dir ./pkg/licenseapi \
