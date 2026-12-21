@@ -347,8 +347,8 @@ features:
   displayName: "Argo Integration"
   module: "integrations"
   ui:
-    description: "Argo CD Integration automates the import of environments as deployment targets into Argo CD including permission sync."
-    docsLink: "https://www.vcluster.com/docs/platform/integrations/argocd"
+    description: "Argo CD Integration registers clusters with Argo CD or Akuity as deployment targets and manages Argo CD Applications on them."
+    docsLink: "https://www.vcluster.com/docs/platform/integrations/gitops-cicd/argocd"
 - name: "vcp-distro-integrations-kube-virt"
   displayName: "KubeVirt Integration"
   module: "integrations"
